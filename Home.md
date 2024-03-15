@@ -21,7 +21,15 @@ Tap to upload a landmark photo. You will have the option to either take a photo 
 
 Then a page with the name of the landmark at the top, the photo you uploaded, number of stars the community has given it, and a chat with the AI.
 
+<img src="https://github.com/RandomY-2/CS130/assets/32949625/c4563f21-98e1-4040-b70d-764759c713ab" width="350">
+
+You can chat with the AI and ask all the questions you want. You can exit by clicking the back arrow at the top left.
+
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/1972ba3e-a6df-4e60-915a-16a4de760f99" width="350">
+
+It will bring you back to the upload photo page. You can click the profile icon in the top right to see your profile. The default profile picture will be shown.
+
+<img src="https://github.com/RandomY-2/CS130/assets/32949625/910cab1f-687d-42ae-8f30-fb2847227f51" width="350">
 
 
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/bb31479d-5521-45ce-9d1d-f9806a2469aa" width="350">
@@ -35,15 +43,11 @@ Then a page with the name of the landmark at the top, the photo you uploaded, nu
 
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/27b3b22b-3498-4a20-bd89-23d3ddf455d7" width="350">
 
-<img src="https://github.com/RandomY-2/CS130/assets/32949625/910cab1f-687d-42ae-8f30-fb2847227f51" width="350">
 
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/2b26a300-e375-4ec2-9d74-bc0da256914d" width="350">
 
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/c4563f21-98e1-4040-b70d-764759c713ab" width="350">
 
-
-
-<img src="https://github.com/RandomY-2/CS130/assets/32949625/ec23f2c8-1ff8-49c8-9e3d-35d6ee55f6b8" width="350">
 
 <img src="https://github.com/RandomY-2/CS130/assets/32949625/36e0320c-d66e-4402-af7f-b971959d204b" width="350">
 
@@ -56,9 +60,7 @@ Then a page with the name of the landmark at the top, the photo you uploaded, nu
 
 
 
-It will bring you back to the upload photo page. You can click the profile icon in the top right to see your profile. The default profile picture will be shown.
 
-If you want to, you can upload a new profile picture by clicking it. You will have the choice to take a photo or upload one.
 
 
 You can also change your name.
